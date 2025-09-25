@@ -1,0 +1,30 @@
+import java.util.ArrayList
+
+//task 1
+
+
+public class Team {
+
+priavte String name;
+
+private int rank; 
+
+private String names []; 
+
+private ArrayList<String> players;
+
+public Team (String teamName){
+		this.teamName = name;
+		this.players = new ArrayList <>();
+}
+
+
+publiv void setRank (int rank) {
+
+this.rank = rank;
+
+
+}
+
+}
+
